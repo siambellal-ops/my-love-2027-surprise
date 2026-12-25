@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>আমার ভালোবাসা তুমি ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;background:linear-gradient(145deg,#ffe1eb,#fff4f6 55%,#ffe6d9);font-family:system-ui,"Noto Sans Bengali",sans-serif;color:#633746;text-align:center}.card{max-width:520px;width:100%;padding:34px 24px;border-radius:28px;background:#ffffffd9;box-shadow:0 18px 55px #b75a7930;border:1px solid #fff}.heart{font-size:42px;animation:pulse 1.5s infinite}@keyframes pulse{50%{transform:scale(1.12)}}h1{font-size:clamp(28px,7vw,40px);margin:12px 0;color:#c33f68}p{font-size:18px;line-height:1.8}.small{font-size:14px;color:#966c7a}.btn{border:0;border-radius:999px;padding:13px 22px;margin:8px;background:#d94f79;color:white;font-size:17px;cursor:pointer}.btn.alt{background:#f5dce5;color:#85445d}.hidden{display:none}.message{margin-top:20px;padding:18px;background:#fff1f5;border-radius:18px}.footer{margin-top:22px;font-size:13px;color:#9b7481}
+</style>
+</head>
+<body><main class="card">
+<div class="heart">❤️🌷</div>
+<h1>আমার ভালোবাসা তুমি</h1>
+<p>Hey, Someone Special! 🥹<br>তোমার জন্য ২০২৭ সালের একটা ছোট্ট সারপ্রাইজ আছে।</p>
+<button class="btn" onclick="document.getElementById('surprise').classList.remove('hidden');this.classList.add('hidden')">সারপ্রাইজ দেখো 🎁</button>
+<section id="surprise" class="hidden">
+<div class="message">
+<p>তোমাকে সামনাসামনি দেখা হয়নি, তবুও তোমার প্রতি একটা সুন্দর ভালো লাগা তৈরি হয়েছে। ❤️</p>
+<p>তোমাকে আরও ভালোভাবে জানতে চাই। তোমার হাসির কারণ হতে পারলে ভালো লাগবে। 🌸</p>
+<h2>তুমি কি ২০২৭ সালে আমার বিশেষ মানুষ হওয়ার একটা সুযোগ দেবে? 🥺</h2>
+<p class="small">তোমার উত্তর যাই হোক, আমি সেটাকে সম্মান করব। কোনো চাপ নেই। ❤️</p>
+</div>
+<button class="btn" onclick="document.getElementById('reply').textContent='তোমার উত্তর জানানোর জন্য ধন্যবাদ। ❤️'">হ্যাঁ ❤️</button>
+<button class="btn alt" onclick="document.getElementById('reply').textContent='সময় নাও—তোমার সিদ্ধান্তকে সম্মান করব। 🌷'">আমার একটু সময় চাই 🌷</button>
+<p id="reply" aria-live="polite"></p>
+</section>
+<div class="footer">নতুন বছরের জন্য একটি ছোট্ট শুভেচ্ছা ✨</div>
+</main></body></html>
